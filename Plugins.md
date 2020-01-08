@@ -1,0 +1,1 @@
+You can use PocketMine-MP plugins on Steadfast5. Just make sure it's API is 1.12.0.
