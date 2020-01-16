@@ -1,0 +1,1 @@
+If you are running Windows 8 and below or you don't have `git` installed, download [`git`](https://git-scm.com/downloads) for Steadfast5 to work.
