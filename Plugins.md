@@ -1,1 +1,1 @@
-You can use PocketMine-MP plugins on Steadfast5. The API version for plugins need to be 1.12.0 or it won't work.
+PocketMine-MP plugins will work on Steadfast5. The API version for plugins need to be 1.12.0 or it won't work.
