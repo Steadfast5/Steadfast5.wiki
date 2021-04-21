@@ -1,1 +1,1 @@
-Click [here](https://github.com/IceCruelStuff/DevTools_v1.10.0/releases/download/v1.10.0/DevTools.phar) to download DevTools plugin for Steadfast5. You can use this plugin to make other plugins.
+Click [here](https://github.com/IceCruelStuff/DevTools/releases/latest/download/DevTools.phar) to download DevTools plugin for Steadfast5. You can use this plugin to make other plugins.
